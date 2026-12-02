@@ -5,7 +5,7 @@
 ;; General
 (def person "Manuel Teodoro Tenango")
 
-(def position "R developer")
+(def position "R developer and statistical programmer")
 
 (def location "Gdansk, PL")
 
@@ -85,8 +85,12 @@
                 :l1 "#" :t1 "Private | No link"
                 }])
 
-(def experience [{:header "R Developer"
-                  :left "2022-Present"
+(def experience [{:header "R Statistical Programmer"
+                  :left "2026-current"
+                  :right "Leo Pharma"
+                  :link "https://leo-pharma.com"}
+                 {:header "R Developer"
+                  :left "2022-2025"
                   :right "Sii Poland"
                   :link "https://sii.pl/"
                   }
